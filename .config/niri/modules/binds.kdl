@@ -1,6 +1,5 @@
 include "./binds/audio.kdl"
 include "./binds/column-workspace.kdl"
-include "./binds/misc.kdl"
 include "./binds/programs.kdl"
 
 binds {

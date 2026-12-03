@@ -1,6 +1,6 @@
 # See the full configuration reference: https://rioterm.com/docs/config
 force-theme = "dark"
-theme = "isekai-remastered"
+theme = "isekai-moto"
 confirm-before-quit = false
 
 [renderer]

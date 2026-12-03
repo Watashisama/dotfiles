@@ -9,7 +9,7 @@ local plugins = {
   require("plugins.mini-indentscope"),
   require("plugins.oil"),
   require("plugins.treesitter"),
-  require("plugins.trouble"),
+  -- require("plugins.trouble"),
   require("plugins.vimtex"),
   require("plugins.which-key")
 }

@@ -79,6 +79,5 @@ hl.window_rule({
     class = "com.mitchellh.ghostty",
     fullscreen = false
   },
-  no_blur = false,
-  opacity = "0.9"
+  no_blur = false
 })

@@ -65,3 +65,6 @@ input {
   // Setting max-scroll-amount="0%" makes it work only on windows already fully on screen.
   // focus-follows-mouse max-scroll-amount="0%"
 }
+cursor {
+  xcursor-size 32
+}

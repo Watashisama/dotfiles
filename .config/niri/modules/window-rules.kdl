@@ -34,8 +34,9 @@ blur {
 }
 
 window-rule {
-  match app-id=r#"ghostty$"#
+  match app-id="^rio$"
 
+  opacity 0.9
   background-effect {
     blur true
     xray true
@@ -57,7 +58,10 @@ window-rule {
 // }
 
 window-rule {
-  match title=r#"ec9a6e9fe278eb1a471fbab6f40367d8548078b651d9c71581c57c2a6ca379e0"#
+  match app-id="launcher"
   open-floating true
+
+  default-column-width { fixed 800; }
+  default-window-height { fixed 500; }
 }
 

@@ -13,11 +13,9 @@ module d {
     | where $it != ''
     | each {|it|
       match ($it | str substring ..1) {
-        'MM' => ({value: $"($it | str substring 3..)", description: 'Modified File', style: green})
-        ' M' => ({value: $"($it | str substring 3..)", description: 'Modified File', style: green})
-        'AM' => ({value: $"($it | str substring 3..)", description: 'Modified File', style: green})
-        ' A' => ({value: $"($it | str substring 3..)", description: 'Modified File', style: green})
+        'MM' | ' M' | 'AM' => ({value: $"($it | str substring 3..)", description: 'Modified File', style: green})
         "??" => ({value: $"($it | str substring 3..)", description: 'Untracked File', style: red_bold})
+        _ => null
       }
     }
     | where $it.value =~ $token.text
@@ -58,7 +56,13 @@ module d {
     ]: nothing -> table<status: string, files: string> {
       git -C (dotfiles-dir-check) status -s
       | lines
-      | parse -r '^\s*(?<status>\S+)\s+(?<files>.+)$'
+      | parse -r '^(?<status>.{2})\s*(?<files>.+)$'
+      | each {|row|
+        {
+          status: $row.status
+          files: $row.files
+        }
+      }
     }
 
 # Add modified and untracked files with git add.
