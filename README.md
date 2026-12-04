@@ -16,16 +16,16 @@ You can use any dotfile manager
 
 ![show case](./.show/showcase.png)
 
-## TODO
-- [ ] In built autocomplete with `vim.opt.autocomplete = true` in nvim 0.13
+## To-Do
+- [ ] Built-in autocomplete with `vim.opt.autocomplete = true` in nvim 0.13
 - [x] Hyprland + Quickshell config
 - [x] Make a wallpaper-util in nu(.config/nushell)
     * Add docs to each function.
 
 > [!NOTE]
 > Here are my allegiances
-> - Window manager, Niri but was Hyprland
+> - Window manager, Niri
 > - Shell, Nushell
 > - Wallpaper Daemon, Wpaperd
-> - Terminal, Ghostty
+> - Terminal, Rio
 > - Editor, Neovim, not Emacs the worlds best OS with no good text editor

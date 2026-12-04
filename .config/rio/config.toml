@@ -2,6 +2,7 @@
 force-theme = "dark"
 theme = "isekai-moto"
 confirm-before-quit = false
+hide-mouse-cursor-when-typing = true
 
 [renderer]
 backend = "Webgpu"
@@ -49,3 +50,6 @@ style = "default"
 [fonts.bold-italic]
 family = "JetBrainsMono Nerd Font Mono"
 style = "default"
+
+[keyboard]
+ime-cursor-positioning = true
