@@ -1,10 +1,11 @@
 $env.EDITOR = "nvim"
 $env.VISUAL = "nvim"
-$env.PATH = "/usr/local/bin"
-$env.PATH = ($env.PATH | append /usr/bin)
+
+$env.PATH = ($env.PATH? | default /usr/local/bin/ | append /usr/bin)
 $env.PATH = ($env.PATH | append ($env.HOME | path join ".cargo/bin"))
 $env.PATH = ($env.PATH | append ($env.HOME | path join ".local/bin"))
-# $env.TERM_PROGRAM = "tmux"
+$env.PATH = ($env.PATH | uniq)
+
 $env.COLORTERM = "truecolor"
 $env.LANG = "en_US.UTF-8"
 $env.GH_TELEMETRY = false

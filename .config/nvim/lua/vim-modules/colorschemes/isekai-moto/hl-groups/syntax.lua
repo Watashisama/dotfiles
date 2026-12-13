@@ -77,7 +77,7 @@ local M = {
   ["@markup.list.unchecked"] = { fg = colors.cyan },
   ["@markup.math"] = { fg = colors.yellow },
   ["@markup.raw"] = { fg = colors.fg },
-  ["@markup.raw.markdown_inline"] = { fg = colors.cyan },
+  ["@markup.raw.markdown_inline"] = { fg = colors.cyan, bg = colors.black },
   ["@markup.strikethrough"] = { strikethrough = true },
   ["@markup.strong"] = { bold = true },
   ["@markup.underline"] = { underline = true },

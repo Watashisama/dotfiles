@@ -1,5 +1,5 @@
 local plugins = {
-  -- Plugins that a used
+  -- Plugins that are used
   require("plugins.blink-cmp"),
   require("plugins.figdet"),
   require("plugins.git-integration"),
@@ -7,6 +7,7 @@ local plugins = {
   require("plugins.markdown"),
   require("plugins.mini-hipatterns"),
   require("plugins.mini-indentscope"),
+  -- require("plugins.mini-icons"),
   require("plugins.oil"),
   require("plugins.treesitter"),
   -- require("plugins.trouble"),

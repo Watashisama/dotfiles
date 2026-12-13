@@ -2,7 +2,7 @@ local colors = require("vim-modules.colorschemes.isekai-moto.colors")
 local M = {
   MiniIndentscopeSymbol = { fg = colors.pink },
   MiniIndentscopeSymbolOff = { fg = colors.purple },
-  RenderMarkdownCode = {},
+  RenderMarkdownCode = { bg = colors.black },
   RenderMarkdownH1Bg = { fg = colors.purple, bold = true },
   RenderMarkdownH2Bg = { fg = colors.cyan, bold = true },
   RenderMarkdownH3Bg = { fg = colors.yellow, bold = true },
