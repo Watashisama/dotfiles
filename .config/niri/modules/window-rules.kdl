@@ -65,3 +65,7 @@ window-rule {
   default-window-height { fixed 500; }
 }
 
+window-rule {
+  match app-id="xdg-desktop-portal-gtk"
+  default-window-height { fixed 500; }
+}

@@ -1,0 +1,64 @@
+/*
+chrome://browser/content/browser.xhtml
+*/
+* {
+  font-size: 15px !important;
+  font-family: 'JetBrainsMono Nerd Font Mono';
+  border-radius: 0 !important;
+}
+
+
+/* img.searchmode-switcher-dropmarker { */
+/*   display: none !important */
+/* } */
+
+span.urlbar-visually-hidden,
+toolbarbutton.titlebar-button.titlebar-close,
+image.tab-close-button.close-icon,
+#urlbar-searchmode-switcher,
+#urlbar-searchmode-indicator {
+    display: none !important;
+}
+
+:root {
+  --isekai-moto-fg: #ecf5fe;
+  --isekai-moto-bg: #10171e;
+  --isekai-moto-black: #000d19;
+  --isekai-moto-blue: #3d99f5;
+  --isekai-moto-bracket: #96987c;
+  --isekai-moto-comment: #52522e;
+  --isekai-moto-crimson: #f53d3d;
+  --isekai-moto-cursorbg: #14191f;
+  --isekai-moto-cyan: #09ddec;
+  --isekai-moto-gray: #939f9e;
+  --isekai-moto-green: #56f53d;
+  --isekai-moto-hidden-char: #2e2e1a;
+  --isekai-moto-orange: #fd8c35;
+  --isekai-moto-pink: #f8a0f4;
+  --isekai-moto-purple: #843df5;
+  --isekai-moto-red: #f5503d;
+  --isekai-moto-teal: #00f58b;
+  --isekai-moto-visual: #343434;
+  --isekai-moto-yellow: #f4e61f;
+
+  --toolbar-bgcolor: solid var(--isekai-moto-bg) !important;
+  --toolbar-color: solid var(--isekai-moto-fg) !important;
+
+  --tab-selected-bgcolor: solid var(--isekai-moto-black) !important;
+  --tab-selected-textcolor: solid var(--isekai-moto-fg) !important;
+
+  --lwt-accent-color: solid var(--isekai-moto-bg) !important;
+  --lwt-text-color: solid var(--isekai-moto-fg) !important;
+}
+
+/* html:moz-urlbar#urlbar.urlbar { */
+   /* background: #10171e !important */
+/* } */
+/*
+html:slot
+*/
+
+/* #searchbar { */
+/*   background: solid var(--isekai-moto-bg) !important; */
+/*   border-bottom: 2px solid var(--isekai-moto-green) !important; */
+/* } */

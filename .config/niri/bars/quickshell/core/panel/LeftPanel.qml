@@ -31,7 +31,7 @@ PanelWindow {
 
       Bat { id: _bat } Seperator { color: _bat.color }
 
-      Item { Layout.fillHeight: true } Media { id : media } Item { Layout.fillHeight: true }
+      Media { id : media; Layout.fillHeight: true; anchors.centerIn: parent }
 
       Seperator { color: _internet.color } Internet { id: _internet }
 

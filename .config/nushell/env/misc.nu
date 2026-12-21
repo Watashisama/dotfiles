@@ -12,3 +12,4 @@ $env.GH_TELEMETRY = false
 $env.MANPAGER = "nvim +Man!"
 $env.GTK_THEME = "Adwaita:dark"
 $env.DOTFILES_DIR = $"($nu.home-dir)/dotfiles"
+$env.BAT_THEME = "ansi"

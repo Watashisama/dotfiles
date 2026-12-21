@@ -26,7 +26,7 @@ Item {
         .find(network => network.connected)
 
         if (network)
-        return ` ${network.name}`
+        return ` ${network.name.length > 20 ? network.name.substring(0, 19) + "…" : network.name}`
       }
 
       return " Disconnected"

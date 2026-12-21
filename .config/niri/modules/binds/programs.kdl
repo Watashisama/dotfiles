@@ -1,7 +1,7 @@
 binds {
-  Mod+Q hotkey-overlay-title="Open browser: firefox" {spawn "firefox";}
+  Mod+Q hotkey-overlay-title="Open browser: librewolf" { spawn "librewolf"; }
 
-  Mod+Return hotkey-overlay-title="Open a Terminal with tmux" { spawn-sh "rio -e tmux"; }
+  Mod+Return hotkey-overlay-title="Open a Rio with tmux" { spawn-sh "rio -e tmux"; }
   Mod+Ctrl+Return hotkey-overlay-title="Open a Terminal: rio" { spawn "rio"; }
   Mod+Shift+Return { spawn-sh "rio -e tmux new-session -A"; }
   Mod+Space hotkey-overlay-title="Run an Application" { spawn-sh "rio --app-id=launcher -e ~/.config/niri/scripts/helper-nu-launcher.nu"; }

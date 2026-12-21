@@ -1,0 +1,26 @@
+#!/usr/bin/env nu
+
+def setup [] {
+  mkdir ~/.local/bin;
+  ln -sf $env.CURRENT_FILE ~/.local/bin/($env.CURRENT_FILE | path split | last)
+}
+
+def main [
+  --setup(-S)
+  --story-writting-setup(-s)
+  arg1: string = '.'
+  arg2: string = '.'
+] {
+  if $setup {
+    setup
+  }
+  if $story_writting_setup {
+    tmux split-window -h -c "#{pane_current_path}" "just clean; just create; for _ in (watch . --glob=**/*.tex) { just create }"
+    tmux resize-pane -x 24%
+    tmux split-window -v -c "#{pane_current_path}" $"nvim ($arg2)"
+    # tmux split-window -v -c "#{pane_current_path}"
+    tmux resize-pane -y 70%
+    tmux select-pane -L
+    exec nvim $arg1
+  }
+}
