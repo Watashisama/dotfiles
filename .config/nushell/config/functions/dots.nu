@@ -31,7 +31,7 @@ module d {
     }
   }
   def dotfiles-dir-check [] {
-    if ($env.pwd | path contains ($env.home)/dotfiles) {
+    if ($env.PWD | path contains ($env.HOME)/dotfiles) {
       pwd
     } else {
       $nu.home-dir | path join dotfiles

@@ -99,7 +99,7 @@
       "gg":         Top,
       "G":          Bottom,
       "<Space>":    Select,
-      "<C-Space>":  InvertSelection,
+      "<C-S-Space>":  InvertSelection,
       "/":          EnterSearch,
       "n":          NextResult,
       "N":          PreviousResult,

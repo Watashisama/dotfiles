@@ -3,7 +3,7 @@
 # }
 $env.config.completions.external.completer = {|place|
   fish --command $"complete '--do-complete=($place.command | str replace --all "'" "\\'" | str join ' ')'"
-  | from tsv --flexible --noheaders --no-infer
+  | from tsv --flexible --noheaders
   | rename value description
   | update value {|row|
     let value = $row.value

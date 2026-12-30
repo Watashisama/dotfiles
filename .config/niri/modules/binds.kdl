@@ -14,4 +14,6 @@ binds {
 
   // The quit action will show a confirmation dialog to avoid accidental exits.
   Mod+Shift+E { quit; }
+
+  Mod+Shift+Q { spawn-sh "swaylock --color 00171e --ring-color fd8c35 --ring-caps-lock-color 09ddec --ring-ver-color 3d99f5"; }
 }
